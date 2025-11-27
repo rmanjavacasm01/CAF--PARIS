@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+    <h1>Café Paris</h1>
+    <h2 id="eslogan">Un momento de relax</h2>
+    
+<ul>
+    <li><a href="index.html">Principal</a></li>
+    <li><a href="carta.html">Nuestra Carta</a></li>
+    <li><a href="contacto.html">Contacta con nosotros</a></li>
+</ul>
+<h2>Contacte con nosotros</h2>
+
+<form action="procesacontacto.php" method="get">
+    <p><label for="nombreyapellidos">Nombre y apellidos:</label>
+    <input type="text">
+    </p> 
+
+    <p><label for="fechadenacimiento">Fecha de nacimiento:</label>
+      <input type="date" name="fechadenacimiento">
+    </p>
+  
+    <label for="">Suele consumir:</label>
+    <label for="cafe">Cafe</label>
+    <input type="radio" name="consume" id="cafe">
+    <label for="te">Te</label>
+    <input type="radio" name="consume" id="te">
+    <label for="ambos">Ambos</label>
+    <input type="radio" name="consume" id="ambos">
+    <p><label for="Numerodecafes">Número de cafés al día:</label>
+    <input type="number" maxlength="5">
+    </p>
+    
+    <p><label for="Seleccioncafeteria">Seleccione su cafetería:</label></p>
+    <select name="cafeteria">
+        <option value="Campo de Criptana">Campo de Criptana</option>
+        <option value="Albacete">Albacete</option>
+        <option value="Cuenca">Cuenca</option>
+        <option value="Alcázar de San Juan">Alcázar de San Juan</option>
+    </select>
+    <p><label for="Informacion"> <input type="checkbox">Deseo recibir información sobre novedades y ofertas</label></p>
+    <input type="reset"> <input type="submit">
+</form>
+
+</body>
+</html>
